@@ -20,10 +20,19 @@
 //L. Lamborgini 180,000
 //P. Porsche 911 100,000
 
-class Program
+class Principal
 {
     static void Main(string[] args)
     {
-        PedirDatos.PedirPais();
+        string Resp;
+
+        do
+        {
+            PedirDatos.PedirPais();
+            Console.SetCursorPosition(51, 8);Console.Write("Presiona S para continuar y cualquier otra para salir =");
+            Resp=Console.ReadLine().ToUpper();
+        } 
+        while(Resp == "S");
+        Console.ReadKey();
     }
 }
